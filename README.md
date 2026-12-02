@@ -79,7 +79,7 @@ This repository is designed for:
 If you use the materials in this repository for research, teaching, or publication, please cite the corresponding book:
 
 > Fu, Y., Tan Kian Hao, M., Hong, R., & Lee, P. S.
-> *Topology Optimization for Thermal–Fluid Systems: Theory, Methods, and Applications of Density-Based Topology Optimization for Thermal Management*. First Edition.
+> *Topology Optimization for Thermal–Fluid Systems: Theory, Methods, and Applications of Density-Based Topology Optimization for Thermal Management*.
 
 ---
 
